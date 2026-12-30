@@ -1,0 +1,17 @@
+# Datos de estudiantes: nunca se publican
+*.json
+!sistema/modelos/modelos_sistema_info.json
+*.csv
+*.xlsx
+*.xls
+datos/
+resultados/
+sistema/datos_sistema/
+sistema/historial_demo.json
+
+# Archivos de Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

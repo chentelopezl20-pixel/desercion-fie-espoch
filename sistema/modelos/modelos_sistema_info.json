@@ -1,0 +1,125 @@
+{
+  "1": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.848,
+    "desertores_prueba": 98,
+    "confiable": true
+  },
+  "2": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.893,
+    "desertores_prueba": 78,
+    "confiable": true
+  },
+  "3": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula",
+      "tiene_tercera_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.888,
+    "desertores_prueba": 51,
+    "confiable": true
+  },
+  "4": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula",
+      "tiene_tercera_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.842,
+    "desertores_prueba": 38,
+    "confiable": true
+  },
+  "5": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula",
+      "tiene_tercera_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.804,
+    "desertores_prueba": 30,
+    "confiable": true
+  },
+  "6": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula",
+      "tiene_tercera_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.868,
+    "desertores_prueba": 19,
+    "confiable": true
+  },
+  "7": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula",
+      "tiene_tercera_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.843,
+    "desertores_prueba": 12,
+    "confiable": true
+  },
+  "8": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula",
+      "tiene_tercera_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.827,
+    "desertores_prueba": 7,
+    "confiable": false
+  },
+  "9": {
+    "algoritmo": "Regresión Logística",
+    "variables": [
+      "total_materias",
+      "pct_aprobacion",
+      "nota_promedio",
+      "tiene_segunda_matricula",
+      "tiene_tercera_matricula"
+    ],
+    "umbral": 0.5,
+    "auc_prueba": 0.927,
+    "desertores_prueba": 3,
+    "confiable": false
+  }
+}
