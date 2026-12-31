@@ -2,11 +2,11 @@
 Reentrenamiento de los modelos con los datos guardados en el sistema.
 
 Reproduce el procedimiento de los notebooks del trabajo de titulación:
-  - Fase 2/3 (Objetivo 2): estado final, cohortes, estudiantes nuevos, conjuntos por
+  - Fase 2 y 3: estado final, cohortes, estudiantes nuevos, conjuntos por
     semestre (1 a 9), división 70/30 estratificada y selección de variables (redundancia y VIF).
-  - Fase 4 (Objetivo 3): Regresión Logística, Random Forest y XGBoost en un pipeline con
+  - Fase 4: Regresión Logística, Random Forest y XGBoost en un pipeline con
     StandardScaler, búsqueda de hiperparámetros con GridSearchCV y validación cruzada de 5 pliegues.
-  - Fase 5 (Objetivo 4): selección por AUC de validación cruzada con preferencia por el modelo
+  - Fase 5: selección por AUC de validación cruzada con preferencia por el modelo
     más simple, regla de confiabilidad y calibrador del primer parcial.
 
 Los modelos nuevos se guardan como candidatos; solo reemplazan a los actuales cuando el
